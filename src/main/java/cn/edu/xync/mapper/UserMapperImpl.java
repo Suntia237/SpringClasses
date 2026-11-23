@@ -1,6 +1,6 @@
 package cn.edu.xync.mapper;
 
-public class UserMapperImpl implements UserMapper{
+public class UserMapperImpl implements UserMapper {
     @Override
     public void findAllUsers() {
         System.out.println("findAllUsers");
@@ -8,7 +8,7 @@ public class UserMapperImpl implements UserMapper{
 
     @Override
     public void findUserById(int id) {
-        System.out.println("findUserByid "+id);
+        System.out.println("findUserByid " + id);
     }
 
     public void init() {

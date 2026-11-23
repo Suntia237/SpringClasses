@@ -1,8 +1,5 @@
 package cn.edu.xync;
 
-import cn.edu.xync.mapper.UserMapperImpl;
-import cn.edu.xync.service.UserServiceImpl;
-import org.springframework.context.ApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 
 public class App {
