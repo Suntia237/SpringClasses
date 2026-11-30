@@ -3,19 +3,13 @@ package cn.edu.xync.service;
 import cn.edu.xync.mapper.UserMapper;
 import cn.edu.xync.pojo.User;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Scope;
-import org.springframework.stereotype.Component;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
 
-/**
- * @Description:
- * @Author: GeMeng
- * @Date: 2026/10/26 14:57
- */
+
 //@Component
 @Service
 @Scope("prototype")
@@ -67,12 +61,12 @@ public class UserServiceImpl implements UserService {
     }
 
     @Override
-    public void findAllOrders() {
-        userMapper.
+    public void findAllOrdersWithUser() {
+
     }
 
     @Override
-    public void findAllOrdersWithUser() {
+    public void findAllUsersWithOrders() {
 
     }
 }
