@@ -1,14 +1,27 @@
 package cn.edu.xync.mapper;
 
+import cn.edu.xync.pojo.Order;
+import cn.edu.xync.pojo.User;
+
+import java.util.List;
+
 public class UserMapperImpl implements UserMapper {
+
     @Override
-    public void findAllUsers() {
+    public List<User> findAllUsers() {
         System.out.println("findAllUsers");
+        return null;
     }
 
     @Override
-    public void findUserById(int id) {
+    public User findUserById(int id) {
         System.out.println("findUserByid " + id);
+        return null;
+    }
+
+    @Override
+    public List<Order> findAllOrdersWithUser() {
+        return null;
     }
 
     public void init() {

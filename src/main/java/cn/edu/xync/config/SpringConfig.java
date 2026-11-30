@@ -1,10 +1,9 @@
 package cn.edu.xync.config;
 
-import com.alibaba.druid.pool.DruidDataSource;
-import org.springframework.beans.factory.annotation.Value;
-import org.springframework.context.annotation.*;
-
-import javax.sql.DataSource;
+import org.springframework.context.annotation.ComponentScan;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.Import;
+import org.springframework.context.annotation.PropertySource;
 
 /**
  * @Description:
@@ -13,8 +12,7 @@ import javax.sql.DataSource;
  */
 @Configuration
 @ComponentScan("cn.edu.xync")
-@ImportResource("classpath:jdbc.properties")
+@PropertySource("classpath:jdbc.properties")
 @Import({JdbcConfig.class, MybatisConfig.class})
 public class SpringConfig {
-
 }

@@ -1,5 +1,5 @@
 import cn.edu.xync.config.SpringConfig;
-import cn.edu.xync.service.UserServiceImpl;
+import cn.edu.xync.service.TransferService;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
 /**
@@ -13,34 +13,9 @@ public class App {
 //        ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
         AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(SpringConfig.class);
 //    get bean ：userService
-        UserServiceImpl userService = context.getBean(UserServiceImpl.class);
-        userService.findAllUsers();
-// get the resultset ,output to console
+        TransferService transferService = context.getBean(TransferService.class);
+        transferService.transfer("zhang", "ming", 200);
 
-
-
-        /*UserServiceImpl userService =(UserServiceImpl) context.getBean("userService");
-        UserServiceImpl userService2 = context.getBean("userService2", UserServiceImpl.class);
-        UserMapperImpl userMapper = context.getBean("userMapper",UserMapperImpl.class);
-        UserMapperImpl userMapper2 = context.getBean("userMapper2",UserMapperImpl.class);
-        UserMapperImpl userMapper3 = context.getBean("userMapper2",UserMapperImpl.class);
-        UserMapperImpl userMapper4 = context.getBean("userMapper4",UserMapperImpl.class);*/
-
-//        test bean
-//        userMapper.findAllUsers();
-        /*System.out.println(userMapper);
-        System.out.println(userMapper2);
-        System.out.println(userMapper3);*/
-        /* userService2.findAllUsers();*/
-//        userMapper4.findAllUsers();
         context.registerShutdownHook();
-
-     /*   DataDI dataDI = context.getBean("dataDI", DataDI.class);
-        dataDI.show();
-
-        Object druid = context.getBean("druidDataSource");
-        System.out.println(druid);*/
-//        context.close();
-
     }
 }

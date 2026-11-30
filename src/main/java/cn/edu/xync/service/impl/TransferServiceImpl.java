@@ -1,4 +1,4 @@
-package cn.edu.xync.service.Impl;
+package cn.edu.xync.service.impl;
 import cn.edu.xync.mapper.TransferMapper;
 import cn.edu.xync.service.TransferService;
 import org.springframework.beans.factory.annotation.Autowired;
